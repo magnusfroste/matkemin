@@ -12,7 +12,7 @@ body{background:var(--papper);color:var(--text);font-family:"Trebuchet MS",Verda
 .hud-knapp{min-width:48px;min-height:48px;font-size:22px;border:2px solid var(--ljus);background:var(--kort);
   border-radius:999px;cursor:pointer;}
 
-#spela{display:flex;flex-direction:column;align-items:center;height:calc(100% - 64px);padding:6px 12px 8px;}
+#spela{display:flex;flex-direction:column;align-items:center;height:calc(100% - 64px);padding:32px 12px 8px;}
 .fragrad{font-size:clamp(18px,2.3vw,27px);font-weight:700;text-align:center;margin:6px 0 4px;max-width:940px;}
 
 .scen{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;width:100%;max-width:900px;}
@@ -45,7 +45,7 @@ h2{font-size:clamp(24px,4vw,36px);margin:0 0 8px;color:var(--mork);}
 @media (max-height:700px){
   .kort{min-height:64px;font-size:clamp(17px,1.7vw,19px);}
   .fragrad{margin:2px 0;}
-  #spela{padding-top:2px;}
+  #spela{padding-top:26px;}
 }
 @media (max-width:620px){
   .hud{padding-left:calc(88px + env(safe-area-inset-left));}
