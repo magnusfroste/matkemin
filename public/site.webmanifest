@@ -1,0 +1,17 @@
+{
+  "name": "Matkemin – kolhydrater, proteiner och fetter",
+  "short_name": "Matkemin",
+  "description": "15 uppgifter om matens näringsämnen och deras funktioner i kroppen. Kemi åk 7–9.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#f7f2e6",
+  "theme_color": "#b4622a",
+  "lang": "sv",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

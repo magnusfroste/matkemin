@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matkemin – kolhydrater, proteiner och fetter</title>
+<meta name="description" content="Vad är maten gjord av och vad gör näringen i kroppen? 15 uppgifter om kolhydrater, proteiner och fetter, kemi åk 7–9.">
+<link rel="canonical" href="https://matkemin.shipholm.dev/">
+<meta property="og:title" content="Matkemin – kolhydrater, proteiner och fetter">
+<meta property="og:description" content="15 uppgifter i tre nivåer om matens näringsämnen och deras funktioner i kroppen. Kemi åk 7–9.">
+<meta property="og:image" content="https://matkemin.shipholm.dev/kort.png">
+<meta property="og:type" content="website">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#b4622a">
+<style>
+:root{--papper:#f7f2e6;--text:#26302a;--accent:#b4622a;--mork:#7a3d16;--ljus:#f0d3b8;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Vad är maten gjord av?</p>
+
+  <div class="scen" id="scen" role="img" aria-label="Bild av mat och näringsämnen"></div>
+
+  <div class="svar" id="svar" role="group" aria-label="Svarskort"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Matkemin</h1>
+    <p class="underrubrik">Kolhydrater, proteiner och fetter – vad maten är gjord av och vad den gör i kroppen.</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Matkemin tar matens tre stora näringsämnen. Nivå 1 handlar om att känna igen dem i maten: stärkelse och sockerarter är kolhydrater, ägg och fisk är protein, olja och smör är fett, och kostfiber är kolhydrater som kroppen inte kan bryta ner. Nivå 2 tar funktionerna: kolhydrater ger cellerna energi, protein bygger och reparerar, fett lagrar energi och isolerar, fettlösliga vitaminer behöver fett för att tas upp, och proteinet i maten klipps i aminosyror i magen. Nivå 3 går vidare till energivärden (fett 37 kJ/g mot 17 kJ/g för kolhydrat och protein), glykogenlagring i lever och muskler, de nio essentiella aminosyrorna, mättat och omättat fett samt varför fiber är bra för tarmarna.</p>
+      <p><strong>Kemi åk 7–9.</strong> Det som tränas är att koppla en näringsgrupp till både en matvara och en funktion i kroppen – och att förstå att samma ämnen är kemi, inte bara mat.</p>
+      <p class="lgr22">Kursplan, kemi åk 7–9: ”Kolhydrater, proteiner och fetter samt deras funktioner i människokroppen.”</p>
+      <p>Fakta är hämtade från Livsmedelsverkets näringsuppgifter och Skolverkets kursplan i kemi. Röst: OmniVoice · CC BY-NC. Inga uppgifter sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 av 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du kan kolhydrater, proteiner och fetter.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
