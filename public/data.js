@@ -53,7 +53,7 @@
 
     /* Nivå 3 – energi, aminosyror, fetter */
     { niva: 3, ritning: "gram",
-      fraga: "Ett gram fett ger ungefär 37 kJ. Ett gram kolhydrat eller protein ger ungefär 17 kJ. Vilket ger mest energi per gram?",
+      fraga: "Ett gram av det ena ger ungefär 37 kJ, ett gram av de andra två ungefär 17 kJ. Vilket näringsämne ger mest energi per gram?",
       alt: ["Fett", "Kolhydrat", "Protein"], r: 0,
       forklaring: "Fett ger mer än dubbelt så mycket energi per gram som kolhydrater och protein. Därför mättar en liten mängd fett mycket." },
     { niva: 3, ritning: "glykogen",
